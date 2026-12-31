@@ -1,10 +1,10 @@
 <a href="https://leeksov.com/"><img src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/nightfall.png" width="100%" alt="Leeksov — Reverse engineering &amp; native tools"></a>
 
 <p align="center">
-  <a href="https://leeksov.com/en/"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/blog.png" alt="Blog in English"></a>
-  <a href="https://leeksov.com/ru/"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/articles.png" alt="Статьи на русском"></a>
-  <a href="https://t.me/leeksov_coding"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/channel.png" alt="Telegram channel"></a>
-  <a href="https://t.me/leeksov"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/contact.png" alt="Contact Leeksov"></a>
+  <a href="https://leeksov.com/en/"><img width="23%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/blog.png" alt="Blog in English"></a>
+  <a href="https://leeksov.com/ru/"><img width="23%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/articles.png" alt="Статьи на русском"></a>
+  <a href="https://t.me/leeksov_coding"><img width="23%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/channel.png" alt="Telegram channel"></a>
+  <a href="https://t.me/leeksov"><img width="23%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/contact.png" alt="Contact Leeksov"></a>
 </p>
 
 ### Research
