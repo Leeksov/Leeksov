@@ -1,19 +1,24 @@
-[![Leeksov — a lone traveller above a mountain lake in moonlight](./assets/leeksov.gif)](https://leeksov.com/)
+<a href="https://leeksov.com/"><img src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/nightfall.png" width="100%" alt="Leeksov — Reverse engineering &amp; native tools"></a>
 
-[Blog](https://leeksov.com/en/) · [Статьи на русском](https://leeksov.com/ru/) · [Telegram channel](https://t.me/leeksov_coding) · [Contact](https://t.me/leeksov)
-
-I keep my research notes here and publish longer write-ups in English and Russian. A lot of my work comes down to tracing a single event across an app, its SDKs and the operating system.
+<p align="center">
+  <a href="https://leeksov.com/en/"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/blog.png" alt="Blog in English"></a>
+  <a href="https://leeksov.com/ru/"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/articles.png" alt="Статьи на русском"></a>
+  <a href="https://t.me/leeksov_coding"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/channel.png" alt="Telegram channel"></a>
+  <a href="https://t.me/leeksov"><img width="24%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/contact.png" alt="Contact Leeksov"></a>
+</p>
 
 ### Research
 
-**[AMOS malware on macOS](https://leeksov.com/en/post/amos-macos)** · [Читать на русском](https://leeksov.com/ru/post/amos-macos)
+<a href="https://leeksov.com/en/post/amos-macos"><img width="100%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/amos.png" alt="AMOS malware on macOS — What did the infected Mac actually send?"></a>
 
-An incident report listed 3,081 Chrome cookies. The routine requests I found in the client carried only a bot identifier. I compared the files recovered from the Mac with the request formats I found in the executable.
+The incident report counted **3,081 Chrome cookies**. I traced two requests in the executable to find out what the client sent to its server. [English](https://leeksov.com/en/post/amos-macos) · [На русском](https://leeksov.com/ru/post/amos-macos)
 
-### Projects
+### Selected projects
 
-- **[7zip-macos](https://github.com/Leeksov/7zip-macos)** — A two-pane archive manager for macOS with Finder integration.
-- **[MetalShadersDumper-iOS](https://github.com/Leeksov/MetalShadersDumper-iOS)** — A runtime dumper for Metal shaders in iOS apps.
-- **[theos-windows](https://github.com/Leeksov/theos-windows)** — A native Windows build environment for Theos.
+<p align="center">
+  <a href="https://github.com/Leeksov/7zip-macos"><img width="32%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/archives.png" alt="7zip-macos — a two-pane archive manager for macOS"></a>
+  <a href="https://github.com/Leeksov/MetalShadersDumper-iOS"><img width="32%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/metal.png" alt="MetalShadersDumper-iOS — runtime Metal shader dumper"></a>
+  <a href="https://github.com/Leeksov/theos-windows"><img width="32%" src="https://raw.githubusercontent.com/Leeksov/Leeksov/main/assets/theos.png" alt="Theos — native build tools for Windows"></a>
+</p>
 
 [All projects ↗](https://leeksov.com/en/projects)
